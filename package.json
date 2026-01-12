@@ -1,7 +1,7 @@
 {
   "name": "ktk-cli",
-  "version": "1.0.1",
-  "description": "Production-grade CLI for AI RAG + Blockchain Web3 Startups",
+  "version": "2.0.1",
+  "description": "Production-grade CLI for AI RAG + Blockchain Web3 Startups - Choose your features!",
   "main": "dist/index.js",
   "bin": {
     "ktk": "./bin/ktk.js"
